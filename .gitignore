@@ -1,0 +1,71 @@
+# ========================
+# Node / Angular
+# ========================
+node_modules/
+dist/
+.angular/
+.sass-cache/
+npm-debug.log*
+yarn-error.log*
+.pnp.*
+.yarn/
+
+# ========================
+# Java / Maven / Spring Boot
+# ========================
+target/
+*.class
+*.jar
+*.war
+*.log
+*.iml
+.mvn/
+mvnw
+mvnw.cmd
+
+# ========================
+# IDE & Editor Files
+# ========================
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.local
+.env.*.local
+application-local.properties
+
+# ========================
+# Build & Coverage
+# ========================
+coverage/
+*.lcov
+.nyc_output/
+build/
+
+# ========================
+# Misc
+# ========================
+*.tmp
+*.bak
+*.orig
+*.pid
+*.seed
+h2*.db
+*.trace.db
